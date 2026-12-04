@@ -28,47 +28,43 @@
 ## What it is
 
 Platinum Reforged is a ROM hack of Pokémon Platinum that brings in Black 2 and White 2's battle engine, and
-more of Gen V along with it. The goal of this romhack is to create a Platinum experience in Gen V's more modern
-graphics.
+more of Gen V along with it. The goal is a Platinum experience with Gen V's more modern graphics: the same Sinnoh
+adventure, with a new look and feel.
 
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
-## New in 0.5.1
+## New in 0.6.0
 
-A patch: Pokémon that know Curse no longer crash the game in the summary, Pokémon's shadows sit as in HeartGold,
-wild Pokémon in the overworld shrink away when they leave, and a few more fixes
-([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+The first beta! Sinnoh in BW2's look, Hidden Grottoes, the Medal Rally, BW2's PC box and shops, and Black and White's X
+menu and save screen.
 
-## New in 0.5.0
+<p align="center">
+  <img src="assets/examples/sinnoh_route_204.webp" alt="Dawn walks through Route 204's tall grass among wild Pokémon, and battles a Starly" width="512"><br>
+  <em>Route 204 in BW2's look, with a wild Pokémon in the overworld.</em>
+</p>
 
-Mostly menus this time: the bag, the party and the summary are BW2's now. Thanks to everyone who reported bugs and
-suggested stuff!
+**Sinnoh in BW2's look.** The maps are retextured with BW2's ground, grass, paths, water, cliffs, caves and trees.
 
-**BW2's bag.** Poké Balls, Mail and Battle Items go in the Items pocket, and the Free Space pocket holds whatever you
-put there. Lucas and Dawn carry their own bags from Platinum on the bag screen.
+**Hidden Grottoes.** 21 grottoes across Sinnoh, between the trees as in BW2, each with its own Pokémon (with their
+Hidden Abilities) and items.
 
-**The Y button, as in BW2.** Register key items, bag pockets, and summary or Pokédex pages. With more than one
-registered, Y opens BW2's shortcut menu, and SELECT reorders it.
+**The Medal Rally.** Mr. Medal and BW2's Medal Box, with Sinnoh's own medals in place of Unova's, and the Medal Rally
+Office in Veilstone City. Your older save gets credit for some of what you've already done.
 
-**BW2's party menu and summary**, with Contest Moves and Ribbons pages adapted to BW2's menus. The Stats page ranks
-each stat's IV from S down to F and marks the stats your Pokémon's nature raises and lowers.
+**BW2's PC box and shops, and Black and White's X menu**, on the touch screen, with their save screen.
 
-**BATTLE MENUS is back** in the options: BW2's own touch-screen menus, battle bag and party list (GEN V), or the
-Platinum look of the last releases (PLATINUM).
+**The Exp. Share is a key item now.** Professor Rowan gives it to you with the Pokédex, and you turn it on and off
+whenever you want. The EXPERIENCE option is now CATCH EXP.
 
-**The Linking Cord**, sold at a new counter on the 4th floor of Veilstone Department Store, evolves the Pokémon that
-evolve by trading. And Pokémon can forget HM moves now.
-
-**And some smaller stuff:** a FOLLOWER option to turn your following Pokémon off, surfing on BW2's surf Pokémon with
-its wake behind you, wild Pokémon in the overworld growing into view instead of coming out of shaking grass, more
-animated trainers, and a bunch of bug fixes.
+**And some smaller stuff:** BW2's cut-in for the field moves, breeding that passes abilities by BW2's rule, the Regi
+ruins open to the Champion with the National Pokédex, an experimental CAMERA option, and fewer dropped frames.
 
 Every release and what it changed is on the wiki's
 [What's new](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/) page, and under
 [Releases](../../releases).
 
-Still an alpha, so expect things to break!
+Now in beta, but expect things to break!
 
 ## What's in it
 
@@ -80,6 +76,8 @@ Still an alpha, so expect things to break!
 **Gen V battles everywhere.** Wild Pokémon, trainers, double and tag battles, legendaries, the catching tutorial,
 the Safari Zone, Pal Park and the Battle Frontier. They look, sound and animate like BW2's, but follow Platinum's
 rules (for the most part): moves, abilities, items, catching, Exp. and money work as in Platinum.
+
+**Sinnoh in BW2's look.** The maps are retextured with BW2's ground, grass, paths, water, cliffs, caves and trees.
 
 **BW2's battle backgrounds.** Routes use BW2's open-field look and dynamic backgrounds
 depending on where you are standing: lawn, dirt path, tall grass, mountain, caves, snowfields etc. Every Gym has a
@@ -119,6 +117,18 @@ UI on the bottom screen as well. I retextured it to look as close as possible to
 notice some differences, that is why. Since 0.5.0 BW2's own menus are back too: pick either one with BATTLE MENUS
 in the options.
 
+**Hidden Grottoes.** 21 grottoes across Sinnoh, between the trees as in BW2, each with its own Pokémon (with their
+Hidden Abilities) and items. The wiki has
+[what's in each](https://smoldice.github.io/platinum-reforged-anvil/exploring/hidden-grottoes/).
+
+<p align="center">
+  <img src="assets/examples/hidden_grotto.webp" alt="Dawn follows a narrow path in Eterna Forest into a Hidden Grotto, where an Eevee is waiting" width="512"><br>
+  <em>A Hidden Grotto in Eterna Forest.</em>
+</p>
+
+**The Medal Rally.** Mr. Medal gives you BW2's Medal Box in Jubilife City: 255 medals, with Sinnoh's own in place of
+Unova's. The Medal Rally Office is in Veilstone City.
+
 **Following Pokémon.** Your lead follows you around, with the whole HGSS system ported over: talk to it, mood
 emotes, and if it likes you it'll gift you stuff (fashion accessories, Shiny Leaves, etc). Don't want it? Turn it
 off with FOLLOWER in the options.
@@ -140,8 +150,8 @@ exclusives like Murkrow and Stunky are out there! The wiki has
 </p>
 
 **Wild Pokémon in the overworld.** With WILD POKéMON at VISIBLE, wild Pokémon come out of the grass and caves and
-wander around near you, and you battle one by running into it. Shinies sparkle! RANDOM keeps Platinum's random
-encounters, and BOTH has both.
+wander around near you, and you battle one by running into it. Shinies sparkle, and stay for up to 3 minutes. RANDOM
+keeps Platinum's random encounters, and BOTH has both.
 
 **BW2's Pokédex + habitat stamps.** After your first badge you get the Habitat List: every area in Sinnoh and
 what lives there. See everything in an area for a stamp, catch everything for another, finish it completely for a
@@ -152,12 +162,20 @@ area. Not telling you who or where ;)
   <img src="assets/examples/habitat_stamps.png" alt="The Habitat List on Eterna Forest, both screens, with a stamp landing" width="360">
 </p>
 
-**BW2's menus and speech bubbles.** The bag, the party menu, the summary and the Y button's shortcuts are BW2's, and
-the GEN V message box frame gives you BW2's speech bubbles, pointing at whoever is talking.
+**BW2's menus and speech bubbles.** The bag, the party menu, the summary, the PC box, the shops and the Y button's
+shortcuts are BW2's, and the GEN V message box frame gives you BW2's speech bubbles, pointing at whoever is talking. The
+X menu, on the touch screen, and its save screen are Black and White's, and their banner names each place as you enter
+it.
 
-**More of Gen V.** BW2's transitions into battle, its evolution and egg-hatching scenes, and its
-Critical Health! Low HP Theme. Plus BW2's registration screen when you catch something new, a save select that shows
-your party, names like Bidoof instead of BIDOOF, and its own icon on the DS menu.
+**The Exp. Share is a key item.** On, the whole team gets Exp. (100% to those that fought, 50% to the rest); off, it's
+Platinum's normal Exp. Old saves find it in their Key Items.
+
+**The Linking Cord**, sold at Veilstone Department Store, evolves the Pokémon that evolve by trading, no trade needed.
+Dawn's or Lucas's father gives you one too.
+
+**More of Gen V.** BW2's transitions into battle, its evolution and egg-hatching scenes, its cut-in when a Pokémon uses
+a field move, and its Critical Health! Low HP Theme. Plus BW2's registration screen when you catch something new, a save
+select that shows your party, names like Bidoof instead of BIDOOF, and its own icon on the DS menu.
 
 ## In-game options
 
@@ -171,24 +189,25 @@ you like. You can change any of them at any time. The wiki has
 | BATTLE MENUS | How the battle menus on the Touch Screen look: BW2's own (GEN V), or recreated in Platinum's look (PLATINUM) | GEN V |
 | TRANSITIONS | How battles start from the overworld: Platinum's or BW2's | GEN V |
 | LOW HP | BW2's pinch music, or Platinum's beep, when your Pokémon's HP is low | GEN V |
-| EXPERIENCE | MODERN: the whole team gains Exp. Points (100% to those that fought, 50% to the rest), and catching a Pokémon gives Exp. CLASSIC: as in Platinum | CLASSIC |
+| CATCH EXP. | Catching a Pokémon gives Exp., as defeating it does | OFF |
 | LEVEL CAPS | Your Pokémon stop gaining Exp. at the level of the next Gym Leader's strongest Pokémon, then Cynthia's for the League. No caps once you're Champion | OFF |
 | FAST FORWARD | Twice the speed outside battles: while R is held (HOLD) or always (ON) | OFF |
 | RUNNING | ALWAYS: run without holding B (hold B to walk). Needs the Running Shoes | HOLD |
 | WILD POKéMON | In grass and caves: Platinum's random encounters (RANDOM), wild Pokémon in the overworld to run into instead (VISIBLE), or both (BOTH) | RANDOM |
 | FOLLOWER | Your lead Pokémon walks behind you (ON), or stays in its Poké Ball (OFF) | ON |
+| CAMERA | Platinum's own camera, BW2's with more depth (GEN V), or halfway between (MIXED). The last two are experimental | PLATINUM |
 | TEXT SPEED | Has a new speed, INSTANT, after FAST. A new game starts at FAST | FAST |
 | MESSAGE BOX FRAME | Has a new frame, GEN V, after TYPE 20: BW2's message boxes and speech bubbles. A new game starts at GEN V | GEN V |
 
 > **Changed since 0.1.** The TRAINERS, EVOLUTION and EGG HATCHING options are gone: trainers keep
 > their Platinum sprites (plus the custom ones), and evolution and egg hatching always use BW2's scenes. BATTLE MENUS
-> was gone too, and is back since 0.5.0.
+> was gone too, and is back since 0.5.0. EXPERIENCE is CATCH EXP. since 0.6.0: the rest of it is the Exp. Share's.
 
 ## Planned features
 
 - **A difficulty setting.**
-- **Hidden Grottoes**, with the two starters you didn't pick.
 - More custom trainer sprites.
+- New areas.
 - More to come!
 
 ## How to play
