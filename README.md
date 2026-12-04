@@ -69,7 +69,7 @@ Now in beta, but expect things to break!
 ## What's in it
 
 <p align="center">
-  <img src="assets/examples/battle.gif" alt="Dawn walks into Youngster Tristan's sight on Route 202, then the battle in BW2's engine" width="512"><br>
+  <img src="assets/examples/battle.webp" alt="Dawn walks into Youngster Tristan's sight on Route 202, then the battle in BW2's engine" width="512"><br>
   <em>A trainer battle on Route 202: BW2's battle engine.</em>
 </p>
 
