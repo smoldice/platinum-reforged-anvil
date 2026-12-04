@@ -33,6 +33,12 @@ adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.6.1
+
+A patch: the Pokémon League can be entered again, more indoor battles are in a room made to look like the place, black
+screens before battles are shorter, and a few more fixes
+([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+
 ## New in 0.6.0
 
 The first beta! Sinnoh in BW2's look, Hidden Grottoes, the Medal Rally, BW2's PC box and shops, and Black and White's X
@@ -80,7 +86,9 @@ rules (for the most part): moves, abilities, items, catching, Exp. and money wor
 
 **BW2's battle backgrounds.** Routes use BW2's open-field look and dynamic backgrounds
 depending on where you are standing: lawn, dirt path, tall grass, mountain, caves, snowfields etc. Every Gym has a
-look of its own, and so does the Distortion World.
+look of its own, and so does the Distortion World. Some indoor battles are in a room made to look like the place: the
+Trainers' School, the Valley Windworks, the Galactic Eterna Building, the Old Chateau, and the gate to Hearthome City
+where you battle your rival.
 
 **Trainers.**
 - The Sinnoh Gym Leaders and Cynthia battle with the animated sprites BW2 gave them for the Pokémon World
