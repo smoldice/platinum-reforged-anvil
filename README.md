@@ -17,6 +17,7 @@
 
 [![Get it on Hackdex](https://img.shields.io/badge/Get_it_on-Hackdex-B00F16?style=for-the-badge)](https://www.hackdex.app/hack/pokemon-platinum-reforged)
 [![Read the wiki](https://img.shields.io/badge/Read_the-Wiki-3B6FB6?style=for-the-badge)](https://smoldice.github.io/platinum-reforged-anvil/)
+[![Join the Discord](https://img.shields.io/badge/Join_the-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/MJbXhEk9G)
 
 [How to play](#how-to-play) · [Wiki](https://smoldice.github.io/platinum-reforged-anvil/) · [Options](#in-game-options) · [Troubleshooting](#troubleshooting) · [Report a problem](../../issues)
 
