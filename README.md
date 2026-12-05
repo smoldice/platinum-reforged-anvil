@@ -141,10 +141,6 @@ Unova's. The Medal Rally Office is in Veilstone City.
 emotes, and if it likes you it'll gift you stuff (fashion accessories, Shiny Leaves, etc). Don't want it? Turn it
 off with FOLLOWER in the options.
 
-<p align="center">
-  <img src="assets/examples/following_pokemon.png" alt="Following Pokémon: Lucario walking along on Route 208, a music-note bubble on Route 205, and handing over an Accessory in Floaroma Town" width="792">
-</p>
-
 **BW2's Phenomena.** Rustling grass, dust clouds, shadows and rippling water, with rarer Pokémon and items in them.
 Pokémon that normally only come to honey trees can now also be found in the rustling grass around the tree, so no
 more slathering honey and waiting a whole day for that Munchlax! Some special Pokémon have their own spots too: you
