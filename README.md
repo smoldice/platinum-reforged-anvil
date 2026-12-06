@@ -33,6 +33,12 @@ adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.6.2
+
+A patch for the maps: Wayward Cave's cycling puzzle has its stairs back, so you can't get stuck at its end, Snowpoint
+City's gangway has no invisible wall, the Hidden Grottoes have no yellow line on a DS or 3DS, and the sea's foam is
+tidier ([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+
 ## New in 0.6.1
 
 A patch: the Pokémon League can be entered again, more indoor battles are in a room made to look like the place, black
