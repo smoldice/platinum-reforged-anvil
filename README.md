@@ -126,7 +126,7 @@ where you battle your rival.
 
 | | Platinum | Animated | Overworld |
 | --- | :---: | :---: | :---: |
-| **Bug Catcher** | ![Platinum's Bug Catcher](assets/examples/bug_catcher_platinum.png) | ![The animated Bug Catcher](assets/examples/bug_catcher_animated.gif) | ![The Bug Catcher on the overworld](assets/examples/bug_catcher_overworld.gif) |
+| **Picnicker** | ![Platinum's Picnicker](assets/examples/picnicker_platinum.png) | ![The animated Picnicker](assets/examples/picnicker_animated.gif) | ![The Picnicker on the overworld](assets/examples/picnicker_overworld.gif) |
 | **Aroma Lady** | ![Platinum's Aroma Lady](assets/examples/aroma_lady_platinum.png) | ![The animated Aroma Lady](assets/examples/aroma_lady_animated.gif) | ![The Aroma Lady on the overworld](assets/examples/aroma_lady_overworld.gif) |
 
 </div>
