@@ -33,6 +33,12 @@ adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.6.3
+
+A patch for the Poké Radar: starting a chain sends away the wild Pokémon wandering in the overworld until it ends, and
+in BW2's tall grass the patches shake with BW2's own rustling grass, a shiny one sparkling over it
+([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+
 ## New in 0.6.2
 
 A patch for the maps: Wayward Cave's cycling puzzle has its stairs back, so you can't get stuck at its end, Snowpoint
