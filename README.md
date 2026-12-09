@@ -39,25 +39,25 @@ Everything in it, from the options to where to find each Pokémon, is on the
 A patch for the maps: the Medal Rally Office in Veilstone City has a building of its own in BW2's Medal Office's
 colours, its elevator is walked into, the forest east of Route 214 is in BW2's look all game long, the Solaceon Ruins'
 entrances are doors in the ruins' own stone, and the tall pines on the early routes are regular pines
-([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
 
 ## New in 0.6.3
 
 A patch for the Poké Radar: starting a chain sends away the wild Pokémon wandering in the overworld until it ends, and
 in BW2's tall grass the patches shake with BW2's own rustling grass, a shiny one sparkling over it
-([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
 
 ## New in 0.6.2
 
 A patch for the maps: Wayward Cave's cycling puzzle has its stairs back, so you can't get stuck at its end, Snowpoint
 City's gangway has no invisible wall, the Hidden Grottoes have no yellow line on a DS or 3DS, and the sea's foam is
-tidier ([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+tidier ([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
 
 ## New in 0.6.1
 
 A patch: the Pokémon League can be entered again, more indoor battles are in a room made to look like the place, black
 screens before battles are shorter, and a few more fixes
-([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
 
 ## New in 0.6.0
 
@@ -86,7 +86,7 @@ whenever you want. The EXPERIENCE option is now CATCH EXP.
 ruins open to the Champion with the National Pokédex, an experimental CAMERA option, and fewer dropped frames.
 
 Every release and what it changed is on the wiki's
-[What's new](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/) page, and under
+[Changelog](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/) page, and under
 [Releases](../../releases).
 
 Now in beta, but expect things to break!
