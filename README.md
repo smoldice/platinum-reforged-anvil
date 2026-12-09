@@ -34,6 +34,13 @@ adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.6.4
+
+A patch for the maps: the Medal Rally Office in Veilstone City has a building of its own in BW2's Medal Office's
+colours, its elevator is walked into, the forest east of Route 214 is in BW2's look all game long, the Solaceon Ruins'
+entrances are doors in the ruins' own stone, and the tall pines on the early routes are regular pines
+([all of it on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/whats-new/)).
+
 ## New in 0.6.3
 
 A patch for the Poké Radar: starting a chain sends away the wild Pokémon wandering in the overworld until it ends, and
