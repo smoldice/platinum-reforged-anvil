@@ -1,8 +1,9 @@
 > [!NOTE]
-> **A heads-up: this was made with AI.** Nearly all of the code, the tools, the reverse engineering and the docs was
-> written by an LLM, with me directing, testing and reviewing every step. The maps' retexture was made by hand, with a
-> map editor. I'm a huge Platinum fan and built this for myself.
-> If AI-made projects aren't your thing, that's totally fair: feel free to pass on this one.
+> **A heads-up: this was made with AI.** Most of the code, the tools, the reverse engineering and the docs was written
+> with the help of an LLM. The map retextures were made by hand, with a map editor created for this project with the
+> help of an LLM. I'm a Software Engineer and a huge Platinum fan. I've always wanted to work on a ROM Hack for it and
+> thanks to AI making the development process so much less time consuming, I finally decided to start working on it.
+> If AI assisted projects aren't your thing, that's totally fair: feel free to pass on this one.
 
 > [!IMPORTANT]
 > **Platinum Reforged is on Hackdex: [get it there](https://www.hackdex.app/hack/pokemon-platinum-reforged).**
