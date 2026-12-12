@@ -36,6 +36,12 @@ graphics: the same Sinnoh adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.7.2
+
+A patch with map fixes and one event fix: Marley shows up again on Route 224 after Professor Oak gives you Oak's Letter,
+the hedge in Canalave City is solid, Acuity Cavern's exit is visible, and forest gates and shores look cleaner
+([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+
 ## New in 0.7.1
 
 A patch with two fixes: battles in the Hidden Grottoes have all their sounds again, and Mr. Medal is back inside the
