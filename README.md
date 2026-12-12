@@ -36,6 +36,12 @@ graphics: the same Sinnoh adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.7.1
+
+A patch with two fixes: battles in the Hidden Grottoes have all their sounds again, and Mr. Medal is back inside the
+Pokémon League's Pokémon Center
+([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+
 ## New in 0.7.0
 
 Your own look, battle rooms for every Gym and the Pokémon League, and link battles in the Gen V engine.
