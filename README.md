@@ -36,6 +36,12 @@ graphics: the same Sinnoh adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.7.3
+
+A small patch with map and speech bubble fixes: Wayward Cave's missing stairs and Route 213's Rock Climb wall are back,
+four items you couldn't reach can be picked up again, and the GEN V message box's tail points at whoever is speaking
+([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+
 ## New in 0.7.2
 
 A patch with map fixes and one event fix: Marley shows up again on Route 224 after Professor Oak gives you Oak's Letter,
