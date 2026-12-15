@@ -36,6 +36,12 @@ graphics: the same Sinnoh adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.7.4
+
+A small patch that fixes the Pokédex: every Pokémon a trainer or your partner sends out now counts as seen, so the
+National Pokédex can be reached, and older saves get the Pokémon of the trainers they've beaten marked as seen the first
+time they continue ([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+
 ## New in 0.7.3
 
 A small patch with map and speech bubble fixes: Wayward Cave's missing stairs and Route 213's Rock Climb wall are back,
