@@ -217,7 +217,7 @@ you like. You can change any of them at any time. The wiki has
 
 | Option | What it changes | Starts at |
 | --- | --- | --- |
-| CUSTOM SPRITES | The custom sprites and animations for Gen IV trainers | ON |
+| SPRITES | The custom sprites and animations for Gen IV trainers | ON |
 | BACKGROUNDS | The custom battle backgrounds for indoor and outdoor battles (BOTH), only the battle rooms (INDOOR) or only the outdoor ones (OUTDOOR), or BW2's backgrounds (OFF) | BOTH |
 | BATTLE MENUS | How the battle menus on the Touch Screen look: BW2's own (GEN V), or recreated in Platinum's look (PLATINUM) | GEN V |
 | TRANSITIONS | How battles start from the overworld: Platinum's or BW2's | GEN V |
