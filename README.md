@@ -36,63 +36,35 @@ graphics: the same Sinnoh adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
-## New in 0.7.4
+## New in 0.8.0
 
-A small patch that fixes the Pokédex: every Pokémon a trainer or your partner sends out now counts as seen, so the
-National Pokédex can be reached, and older saves get the Pokémon of the trainers they've beaten marked as seen the first
-time they continue ([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+Gen V battles all the way through, Hard Mode, the first four Gyms remade, and custom battle backgrounds for outdoor
+battles.
 
-## New in 0.7.3
+**Gen V battles.** Battles now work as in Black 2 and White 2, not only look like them: damage, moves, abilities, held
+items, catching (with critical captures) and Exp. Gen V's 92 new moves, BW2's learnsets and egg moves, and BW2's
+descriptions for every move and ability. No Triple or Rotation Battles.
 
-A small patch with map and speech bubble fixes: Wayward Cave's missing stairs and Route 213's Rock Climb wall are back,
-four items you couldn't reach can be picked up again, and the GEN V message box's tail points at whoever is speaking
-([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+**BW2's TMs, and they're reusable:** teaching one doesn't use it up. The Gym Leaders give the same moves as in Platinum,
+and the move tutors teach BW2's tutor moves. Gen V's held items are in too: the Gems, Eviolite, Rocky Helmet, Air
+Balloon and more.
 
-## New in 0.7.2
+**Hard Mode.** Pick it with Professor Rowan in a new game, or turn it on or off any time with DIFFICULTY in the options.
+Trainers keep Platinum's teams and levels, but battle smarter and are better trained, and the Gym Leaders, the Elite
+Four and the other bosses have six Pokémon.
 
-A patch with map fixes and one event fix: Marley shows up again on Route 224 after Professor Oak gives you Oak's Letter,
-the hedge in Canalave City is solid, Acuity Cavern's exit is visible, and forest gates and shores look cleaner
-([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+**The first four Gyms, remade**, each with a battle room to match: a fossil dig in Oreburgh, an old forest in Eterna, a
+hall of stained glass in Hearthome and a boxing hall in Veilstone, with a new puzzle of punching bags. The other four
+will come in a future update.
 
-## New in 0.7.1
+**Custom battle backgrounds outdoors.** Clearings, pines, rocks, snow, forests, palms, a jungle, a desert, cities,
+villages, a flower field, rivers, the sea, caves, a volcano and more, by day, evening and night, with the sky following
+the weather. BACKGROUNDS in the options takes BATTLE ROOMS' place: BOTH, INDOOR, OUTDOOR or OFF.
 
-A patch with two fixes: battles in the Hidden Grottoes have all their sounds again, and Mr. Medal is back inside the
-Pokémon League's Pokémon Center
-([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
-
-## New in 0.7.0
-
-Your own look, battle rooms for every Gym and the Pokémon League, and link battles in the Gen V engine.
-
-<p align="center">
-  <img src="assets/examples/your_look.png" alt="Professor Rowan asks what you look like: Lucas with dark skin and blond hair, Dawn with brown hair" width="640"><br>
-  <em>Pick your look at the start of the game.</em>
-</p>
-
-**Your look.** You can customize your look at the start of the game, skin tone and hair color, and it shows everywhere
-you do, in battle and to the players you link with too. Old saves pick it the first time you continue.
-
-**Custom battle rooms.** Custom battle backgrounds for indoor battles: every Gym, the Elite Four's and Cynthia's rooms,
-the Battle Tower, the Battleground, Galactic HQ, the Lost Tower and more. Can be turned off with BATTLE ROOMS in the
-options.
-
-<p align="center">
-  <img src="assets/examples/battle_rooms.webp" alt="Battles in the Trainers' School, the Lost Tower, the Old Chateau, Sunyshore Gym, Cyrus's room in Galactic HQ and Cynthia's room" width="640"><br>
-  <em>The Trainers' School, the Lost Tower, the Old Chateau, Sunyshore Gym, Galactic HQ and Cynthia's room.</em>
-</p>
-
-**Link battles in the Gen V engine.** Single, double and multi battles in the Union Room and the Colosseum, and the
-Battle Frontier with a friend, recorded as battle videos with BW2's recorder. Reforged links only with Reforged games of
-a compatible version.
-
-**BW2's title screen** with Giratina, and a save select in BW2's own look.
-
-**HGSS's buildings.** Pokémon Centers, Poké Marts and Gyms have them, each Gym in its type's colors, and Wayward Cave is
-dark as HGSS's caves are.
-
-**And some smaller stuff:** new trainer sprites, a Repel that asks "Use another?", both fossils in the Underground
-whatever your trainer ID, Oak's Letter in Eterna City once you've caught Articuno, Zapdos and Moltres, and a more
-detailed Distortion World.
+**And some smaller stuff:** Rotom's forms (the Secret Key is by the TV in the Old Chateau), mints, the Ability Capsule
+and Hyper Training, two new shops (Chansey Supply and Delibird Presents), BW2's options screen and menu sounds, a bigger
+bag, poison that only hurts in battle, BIKE MUSIC to keep the area's music on the Bicycle, BW2's camera in the Hidden
+Grottoes, the Battle Girl animated, and DiegoWT's Harlequin and Pokéfan on the map.
 
 Every release and what it changed is on the wiki's
 [Changelog](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/) page, and under
@@ -108,8 +80,12 @@ Still in beta, so expect things to break!
 </p>
 
 **Gen V battles everywhere.** Wild Pokémon, trainers, double and tag battles, legendaries, the catching tutorial, the
-Safari Zone, Pal Park, the Battle Frontier and link battles. They look, sound and animate like BW2's, but follow
-Platinum's rules (for the most part): moves, abilities, items, catching, Exp. and money work as in Platinum.
+Safari Zone, Pal Park, the Battle Frontier and link battles. They look, sound and animate like BW2's, and follow BW2's
+rules: Gen V's moves, abilities, held items, catching and Exp., BW2's learnsets and reusable TMs. The wiki has
+[what changed](https://smoldice.github.io/platinum-reforged-anvil/battles/rules/).
+
+**Hard Mode.** Smarter trainers with better trained teams, and bosses with six Pokémon. Pick it with Professor Rowan in
+a new game, or turn it on or off any time with DIFFICULTY in the options.
 
 <p align="center">
   <img src="assets/examples/link_battle.webp" alt="A multi battle in the Colosseum: You are challenged by Leo and Mia!" width="384"><br>
@@ -117,21 +93,21 @@ Platinum's rules (for the most part): moves, abilities, items, catching, Exp. an
 </p>
 
 **Sinnoh in BW2's look.** The maps are retextured with BW2's ground, grass, paths, water, cliffs, caves and trees.
-Pokémon Centers, Marts and Gyms have HGSS's buildings.
+Pokémon Centers, Marts and Gyms have HGSS's buildings, and Oreburgh, Eterna, Hearthome and Veilstone Gyms are remade:
+a fossil dig, an old forest, a hall of stained glass and a boxing hall.
 
 <p align="center">
   <img src="assets/examples/sinnoh_route_204.webp" alt="Dawn walks through Route 204's tall grass among wild Pokémon, and battles a Starly" width="512"><br>
   <em>Route 204 in BW2's look, with a wild Pokémon in the overworld.</em>
 </p>
 
-**BW2's battle backgrounds.** Routes use BW2's open-field look and dynamic backgrounds
-depending on where you are standing: lawn, dirt path, tall grass, mountain, caves, snowfields etc. The Distortion World
-has a look of its own.
-
-**Custom battle rooms.** Indoor battles have custom battle backgrounds of the place you're in: every Gym, the Elite
-Four's and Cynthia's rooms, the Battle Tower, the Battleground, the Union Room and the Colosseum, Galactic HQ, the Lost
-Tower, the Old Chateau, the Trainers' School and more. The wiki has
-[all of them](https://smoldice.github.io/platinum-reforged-anvil/battles/backgrounds/#battle-rooms).
+**Custom battle backgrounds.** Outdoor battles have backgrounds made for the place, by day, evening and night:
+clearings, pines, rocks, snow, forests, palms, a jungle, a desert, cities, villages, a flower field, rivers, the sea,
+caves, a volcano and more, with the sky following the weather. Indoor battles have custom battle rooms of the place
+you're in: every Gym, the Elite Four's and Cynthia's rooms, the Battle Tower, the Battleground, the Union Room and the
+Colosseum, Galactic HQ, the Lost Tower, the Old Chateau, the Trainers' School and more. The Distortion World has a look
+of its own. The wiki has
+[all of them](https://smoldice.github.io/platinum-reforged-anvil/battles/backgrounds/).
 
 **Your look.** Your skin tone and hair color, picked at the start of the game, on the map, in battle, your trainer card,
 the Hall of Fame and to other players.
@@ -142,9 +118,10 @@ the Hall of Fame and to other players.
   sprites. I think it turned out decent if not good. For Ace Trainer, Fisherman, Worker, Lass, Waitress, Waiter, Black
   Belt, Hiker, Psychic, Rich Boy, Gentleman, Youngster, Twins, Swimmer, Lady, Socialite, Cyclist and School Kid I
   recolored and/or retextured BW2's sprites and animations to look like their Platinum counterparts. The Parasol Lady
-  and the male Pokéfan have BW2's sprites as they are, on the overworld in BW2's colors too. For Roughneck, Clown, Aroma
-  Lady, Picnicker, Camper, Bug Catcher, Scientist, the Galactic Grunts and Commanders Mars and Jupiter I animated their
-  already existing battle sprites. I'll try to add more as I go. *Togglable in the options menu.*
+  and the male Pokéfan have BW2's sprites as they are, and the Clown is BW2's Harlequin. On the overworld the Clown and
+  the male Pokéfans you battle are DiegoWT's Gen 5 sprites. For Roughneck, Aroma Lady, Picnicker, Camper, Bug Catcher,
+  Scientist, Battle Girl, the Galactic Grunts and Commanders Mars and Jupiter I animated their already existing battle
+  sprites. I'll try to add more as I go. *Togglable in the options menu.*
 - Every other trainer keeps their Platinum sprite, in battle and on the overworld.
 
 <div align="center">
@@ -222,10 +199,15 @@ Platinum's normal Exp. Old saves find it in their Key Items.
 **The Linking Cord**, sold at Veilstone Department Store, evolves the Pokémon that evolve by trading, no trade needed.
 Dawn's or Lucas's father gives you one too.
 
+**Mints, the Ability Capsule and Hyper Training.** Mints change which stats a nature raises and lowers, the Ability
+Capsule switches a Pokémon's ability, and a man at Snowpoint City's port Hyper Trains your Pokémon for Bottle Caps. Two
+new shops, Chansey Supply and Delibird Presents, sell them, with medicine and Poké Balls.
+
 **More of Gen V.** BW2's transitions into battle, its evolution and egg-hatching scenes, its cut-in when a Pokémon uses
 a field move, and its Critical Health! Low HP Theme. Plus BW2's title screen with Giratina, BW2's registration screen
-when you catch something new, BW2's save select, which shows your party, HGSS's darkness in dark caves, names like
-Bidoof instead of BIDOOF, and its own icon on the DS menu.
+when you catch something new, BW2's Move Relearner screen, BW2's options screen and menu sounds, BW2's save select,
+which shows your party, HGSS's darkness in dark caves, names like Bidoof instead of BIDOOF, a bag with room for one of
+every item, poison that only hurts in battle, and its own icon on the DS menu.
 
 ## In-game options
 
@@ -236,14 +218,16 @@ you like. You can change any of them at any time. The wiki has
 | Option | What it changes | Starts at |
 | --- | --- | --- |
 | CUSTOM SPRITES | The custom sprites and animations for Gen IV trainers | ON |
-| BATTLE ROOMS | The custom battle rooms for indoor battles (ON), or BW2's backgrounds (OFF) | ON |
+| BACKGROUNDS | The custom battle backgrounds for indoor and outdoor battles (BOTH), only the battle rooms (INDOOR) or only the outdoor ones (OUTDOOR), or BW2's backgrounds (OFF) | BOTH |
 | BATTLE MENUS | How the battle menus on the Touch Screen look: BW2's own (GEN V), or recreated in Platinum's look (PLATINUM) | GEN V |
 | TRANSITIONS | How battles start from the overworld: Platinum's or BW2's | GEN V |
 | LOW HP | BW2's pinch music, or Platinum's beep, when your Pokémon's HP is low | GEN V |
 | CATCH EXP. | Catching a Pokémon gives Exp., as defeating it does | OFF |
 | LEVEL CAPS | Your Pokémon stop gaining Exp. at the level of the next Gym Leader's strongest Pokémon, then Cynthia's for the League. No caps once you're Champion | OFF |
+| DIFFICULTY | NORMAL, or HARD for Hard Mode. While it's on, LEVEL CAPS stays ON and BATTLE STYLE stays SET | NORMAL |
 | FAST FORWARD | Twice the speed outside battles: while R is held (HOLD) or always (ON) | OFF |
 | RUNNING | ALWAYS: run without holding B (hold B to walk). Needs the Running Shoes | HOLD |
+| BIKE MUSIC | At OFF, the area's music keeps playing while you ride the Bicycle | ON |
 | WILD POKéMON | In grass and caves: Platinum's random encounters (RANDOM), wild Pokémon in the overworld to run into instead (VISIBLE), or both (BOTH) | RANDOM |
 | FOLLOWER | Your lead Pokémon walks behind you (ON), or stays in its Poké Ball (OFF) | ON |
 | CAMERA | Platinum's own camera, BW2's with more depth (GEN V), or halfway between (MIXED). The last two are experimental | PLATINUM |
@@ -253,10 +237,11 @@ you like. You can change any of them at any time. The wiki has
 > **Changed since 0.1.** The TRAINERS, EVOLUTION and EGG HATCHING options are gone: trainers keep
 > their Platinum sprites (plus the custom ones), and evolution and egg hatching always use BW2's scenes. BATTLE MENUS
 > was gone too, and is back since 0.5.0. EXPERIENCE is CATCH EXP. since 0.6.0: the rest of it is the Exp. Share's.
+> BATTLE ROOMS is BACKGROUNDS since 0.8.0: if you had it OFF, BACKGROUNDS starts at OFF.
 
 ## Planned features
 
-- **A difficulty setting.**
+- **The other four Gyms, remade.**
 - More custom trainer sprites.
 - New areas.
 - More to come!
@@ -285,7 +270,7 @@ features need changes an original save can't hold, you'll be able to opt out of 
 Yes. You're asked the first time you continue it.
 
 **Can I link with a friend?**<br>
-Yes, if you both play Reforged in compatible versions: link battles, trades and the rest over local wireless. Battles over
+Yes, if you both play Reforged in compatible versions (0.8.0 links only with 0.8.0): link battles, trades and the rest over local wireless. Battles over
 Wi-Fi aren't in yet.
 
 **I updated and already beat the first Gym. Do I get the Habitat List?**<br>
@@ -306,7 +291,8 @@ Platinum Reforged is built on the work of the Pokémon decompilation community:
 - [pokebw2](https://github.com/fuddlesworth/pokebw2), the Pokémon Black 2 and White 2 decompilation.
 
 The Pokédex's maps of Sinnoh are based on a map from [Bulbapedia](https://bulbapedia.bulbagarden.net/). The Linking
-Cord's item sprite is from Pokémon Rouge.
+Cord's item sprite is from Pokémon Rouge. The Clown's and the male Pokéfan's overworld sprites are from DiegoWT's
+[Gen 5 Characters in Gen 4 OW style](https://eeveeexpo.com/resources/370/).
 
 ## Disclaimer
 
