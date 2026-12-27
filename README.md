@@ -36,6 +36,13 @@ graphics: the same Sinnoh adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.8.1
+
+A small patch that fixes bugs from 0.8.0: the Hidden Grotto on Route 205 can be entered, surfing under a bridge no longer
+puts you on top of it, Fisherman Cody on Route 208 can be battled, and the "!" has Platinum's sound again. Catching a
+Pokémon also plays BW2's jingle now
+([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+
 ## New in 0.8.0
 
 Gen V battles all the way through, Hard Mode, the first four Gyms remade, and custom battle backgrounds for outdoor
@@ -270,7 +277,7 @@ features need changes an original save can't hold, you'll be able to opt out of 
 Yes. You're asked the first time you continue it.
 
 **Can I link with a friend?**<br>
-Yes, if you both play Reforged in compatible versions (0.8.0 links only with 0.8.0): link battles, trades and the rest over local wireless. Battles over
+Yes, if you both play Reforged in compatible versions (0.8.0 and 0.8.1 link with each other, not with older ones): link battles, trades and the rest over local wireless. Battles over
 Wi-Fi aren't in yet.
 
 **I updated and already beat the first Gym. Do I get the Habitat List?**<br>
