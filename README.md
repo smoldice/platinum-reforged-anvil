@@ -1,5 +1,5 @@
 > [!NOTE]
-> **A heads-up: this was made with AI.** Most of the code, the tools, the reverse engineering and the documentation was
+> **A heads-up: this was made with the help of AI.** Most of the code, the tools, the reverse engineering and the documentation was
 > written with the help of an LLM. The map retextures were made by hand, with a map editor created for this project with
 > the help of an LLM. I'm a Software Engineer and a huge Platinum fan. I've always wanted to work on a ROM Hack for it
 > and thanks to AI making the development process so much less time consuming, I finally decided to start working on it.
