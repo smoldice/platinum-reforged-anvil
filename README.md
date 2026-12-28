@@ -14,7 +14,7 @@
 
 <img src="assets/wordmark.png" alt="Platinum Reforged" width="560">
 
-**Pokémon Platinum with BW2's battle engine.**<br>
+**Pokémon Platinum with BW2's battle engine and graphics.**<br>
 
 [![Get it on
 Hackdex](https://img.shields.io/badge/Get_it_on-Hackdex-B00F16?style=for-the-badge)](https://www.hackdex.app/hack/pokemon-platinum-reforged)
