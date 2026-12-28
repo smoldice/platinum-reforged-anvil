@@ -36,6 +36,13 @@ graphics: the same Sinnoh adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+## New in 0.8.2
+
+A small patch that fixes four bugs that could block you in 0.8.1: the Lost Tower no longer freezes, Hearthome Gym's warp
+pad no longer traps you, TM93's item ball no longer blocks the way out of the water in Victory Road, and the invisible wall
+on Route 213's stairs is gone
+([every release on the wiki](https://smoldice.github.io/platinum-reforged-anvil/start/changelog/)).
+
 ## New in 0.8.1
 
 A small patch that fixes bugs from 0.8.0: the Hidden Grotto on Route 205 can be entered, surfing under a bridge no longer
@@ -277,7 +284,7 @@ features need changes an original save can't hold, you'll be able to opt out of 
 Yes. You're asked the first time you continue it.
 
 **Can I link with a friend?**<br>
-Yes, if you both play Reforged in compatible versions (0.8.0 and 0.8.1 link with each other, not with older ones): link battles, trades and the rest over local wireless. Battles over
+Yes, if you both play Reforged in compatible versions (0.8.0, 0.8.1 and 0.8.2 link with each other, not with older ones): link battles, trades and the rest over local wireless. Battles over
 Wi-Fi aren't in yet.
 
 **I updated and already beat the first Gym. Do I get the Habitat List?**<br>
