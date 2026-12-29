@@ -1,0 +1,85 @@
+name: Share a community patch
+description: A translation or another change you made for Platinum Reforged, to be listed on the wiki.
+title: "[Community patch] "
+labels: ["community patch"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for making something for Platinum Reforged! Once I've had a look, it goes on the wiki's [Community patches](https://smoldice.github.io/platinum-reforged-anvil/start/community-patches/) page.
+
+        **Before you start:**
+        - Make your patch from the **Platinum Reforged ROM** to yours, so it only has your changes. Please don't send a patch for a clean Pokémon Platinum with the whole hack in it.
+        - Put it online yourself, somewhere it will stay up. A GitHub repo of your own, with the patch under Releases, is free and works well.
+
+        When you update your patch, edit this post and leave a comment.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: German translation
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      description: Pick both if it's both.
+      multiple: true
+      options:
+        - Translation
+        - Enhancement
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: If it's translated, the language it's in.
+  - type: input
+    id: version
+    attributes:
+      label: Platinum Reforged version it's for
+      placeholder: 0.8.2-beta
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What it does
+      description: What's changed, and anything unfinished or that you know doesn't work.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the patch
+      description: The page people download it from. Don't attach the patch here.
+      placeholder: https://github.com/you/your-patch/releases/latest
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots
+      description: Drag them in here. The first one goes on the wiki.
+  - type: textarea
+    id: credits
+    attributes:
+      label: Credits
+      description: Everyone whose work is in it, and what you used AI for, if you did.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you send it
+      options:
+        - label: It's a patch, with no ROM in it.
+          required: true
+        - label: It's applied to the Platinum Reforged ROM, not to a clean Pokémon Platinum.
+          required: true
+        - label: It's my work, or I have permission to share what's in it, and it's free.
+          required: true
+        - label: It can be listed on the wiki, with my name and screenshots.
+          required: true
