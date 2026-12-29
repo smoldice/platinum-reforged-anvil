@@ -67,7 +67,7 @@ body:
     id: credits
     attributes:
       label: Credits
-      description: Everyone whose work is in it, and what you used AI for, if you did.
+      description: Everyone whose work is in it.
     validations:
       required: true
   - type: checkboxes
