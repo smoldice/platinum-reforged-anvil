@@ -10,7 +10,7 @@ body:
 
         **Before you start:**
         - Make your patch from the **Platinum Reforged ROM** to yours, so it only has your changes. Please don't send a patch for a clean Pokémon Platinum with the whole hack in it.
-        - Put it online yourself, somewhere it will stay up. A GitHub repo of your own, with the patch under Releases, is free and works well.
+        - Put it online, somewhere it will stay up. A GitHub repo of your own, with the patch under Releases, is free and works well.
 
         When you update your patch, edit this post and leave a comment.
   - type: input
