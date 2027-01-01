@@ -36,6 +36,8 @@ graphics: the same Sinnoh adventure, with a new look and feel.
 Everything in it, from the options to where to find each Pokémon, is on the
 **[wiki](https://smoldice.github.io/platinum-reforged-anvil/)**.
 
+**Community patches** add translations and other extras made by players: [check them out here](https://smoldice.github.io/platinum-reforged-anvil/start/community-patches/).
+
 ## New in 0.8.2
 
 A small patch that fixes four bugs that could block you in 0.8.1: the Lost Tower no longer freezes, Hearthome Gym's warp
